@@ -126,4 +126,16 @@
     <string name="content_desc_toggle">Toggle</string>
     <string name="loading">Loading…</string>
     <string name="no_results">No results found</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Eguneraketa erabilgarri</string>
+    <string name="in_app_update_available_desc">Bertsio berriago bat prest dago Google Play-n.</string>
+    <string name="in_app_update_btn_update">Eguneratu orain</string>
+    <string name="in_app_update_downloading">Eguneraketa deskargatzen…</string>
+    <string name="in_app_update_downloading_progress">Eguneraketa deskargatzen (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Eguneraketa instalatzeko prest</string>
+    <string name="in_app_update_ready_desc">Berrabiarazi aplikazioa eguneraketa osatzeko.</string>
+    <string name="in_app_update_btn_restart">Berrabiarazi</string>
+    <string name="in_app_update_btn_dismiss">Baztertu</string>
+    <string name="in_app_update_installing">Eguneraketa instalatzen…</string>
 </resources>

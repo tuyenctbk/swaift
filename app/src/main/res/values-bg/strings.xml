@@ -126,4 +126,16 @@
     <string name="content_desc_toggle">Toggle</string>
     <string name="loading">Loading…</string>
     <string name="no_results">No results found</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Налична е актуализация</string>
+    <string name="in_app_update_available_desc">По-нова версия е налична в Google Play.</string>
+    <string name="in_app_update_btn_update">Актуализирай сега</string>
+    <string name="in_app_update_downloading">Изтегляне на актуализацията…</string>
+    <string name="in_app_update_downloading_progress">Изтегляне на актуализацията (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Актуализацията е готова за инсталиране</string>
+    <string name="in_app_update_ready_desc">Рестартирайте приложението, за да завършите актуализацията.</string>
+    <string name="in_app_update_btn_restart">Рестартиране</string>
+    <string name="in_app_update_btn_dismiss">Затвори</string>
+    <string name="in_app_update_installing">Инсталиране на актуализацията…</string>
 </resources>

@@ -126,4 +126,16 @@
     <string name="content_desc_toggle">Toggle</string>
     <string name="loading">Loading…</string>
     <string name="no_results">No results found</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Actualización dispoñible</string>
+    <string name="in_app_update_available_desc">Hai unha nova versión lista en Google Play.</string>
+    <string name="in_app_update_btn_update">Actualizar agora</string>
+    <string name="in_app_update_downloading">Descargando actualización…</string>
+    <string name="in_app_update_downloading_progress">Descargando actualización (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Actualización lista para instalar</string>
+    <string name="in_app_update_ready_desc">Reinicia a aplicación para completar a actualización.</string>
+    <string name="in_app_update_btn_restart">Reiniciar</string>
+    <string name="in_app_update_btn_dismiss">Descartar</string>
+    <string name="in_app_update_installing">Instalando actualización…</string>
 </resources>

@@ -126,4 +126,16 @@
     <string name="content_desc_toggle">Toggle</string>
     <string name="loading">Loading…</string>
     <string name="no_results">No results found</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ</string>
+    <string name="in_app_update_available_desc">Google Play \'ਤੇ ਨਵਾਂ ਸੰਸਕਰਣ ਤਿਆਰ ਹੈ।</string>
+    <string name="in_app_update_btn_update">ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ</string>
+    <string name="in_app_update_downloading">ਅੱਪਡੇਟ ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…</string>
+    <string name="in_app_update_downloading_progress">ਅੱਪਡੇਟ ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਤਿਆਰ ਹੈ</string>
+    <string name="in_app_update_ready_desc">ਅੱਪਡੇਟ ਪੂਰਾ ਕਰਨ ਲਈ ਐਪ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰੋ।</string>
+    <string name="in_app_update_btn_restart">ਮੁੜ-ਚਾਲੂ ਕਰੋ</string>
+    <string name="in_app_update_btn_dismiss">ਬੰਦ ਕਰੋ</string>
+    <string name="in_app_update_installing">ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਹੋ ਰਿਹਾ ਹੈ…</string>
 </resources>

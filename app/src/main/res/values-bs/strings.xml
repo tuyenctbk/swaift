@@ -126,4 +126,16 @@
     <string name="content_desc_toggle">Toggle</string>
     <string name="loading">Loading…</string>
     <string name="no_results">No results found</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Dostupno je ažuriranje</string>
+    <string name="in_app_update_available_desc">Novija verzija je spremna na Google Playu.</string>
+    <string name="in_app_update_btn_update">Ažuriraj sada</string>
+    <string name="in_app_update_downloading">Preuzimanje ažuriranja…</string>
+    <string name="in_app_update_downloading_progress">Preuzimanje ažuriranja (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Ažuriranje je spremno za instalaciju</string>
+    <string name="in_app_update_ready_desc">Ponovo pokrenite aplikaciju da dovršite ažuriranje.</string>
+    <string name="in_app_update_btn_restart">Ponovo pokreni</string>
+    <string name="in_app_update_btn_dismiss">Odbaci</string>
+    <string name="in_app_update_installing">Instaliranje ažuriranja…</string>
 </resources>

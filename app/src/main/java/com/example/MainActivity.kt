@@ -1,5 +1,10 @@
 package com.example
 
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Box
+import com.example.update.InAppUpdateController
+import com.example.update.InAppUpdateHost
+
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -18,8 +23,20 @@ import com.example.viewmodel.ZenFlowViewModel
 
 // lint-ignore-memory-leak
 class MainActivity : ComponentActivity() {
+    private lateinit var inAppUpdateController: InAppUpdateController
+
+    private val inAppUpdateLauncher = registerForActivityResult(
+        ActivityResultContracts.StartIntentSenderForResult()
+    ) { result ->
+        inAppUpdateController.handleActivityResult(result.resultCode)
+    }
+
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
+        inAppUpdateController = InAppUpdateController(this).also {
+            it.attach(inAppUpdateLauncher)
+        }
+        inAppUpdateController.checkForUpdates(manual = false, autoLaunchFlow = true)
     enableEdgeToEdge()
 
     if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU) {
@@ -31,6 +48,8 @@ class MainActivity : ComponentActivity() {
     startAutomationService()
 
     setContent {
+            InAppUpdateHost(controller = inAppUpdateController) {
+
       val mainViewModel: ZenFlowViewModel = viewModel()
       val themeMode by mainViewModel.themeMode.collectAsStateWithLifecycle()
 
@@ -48,11 +67,14 @@ class MainActivity : ComponentActivity() {
           ZenFlowNav(viewModel = mainViewModel)
         }
       }
-    }
+    
+            }
+        }
   }
 
   override fun onResume() {
     super.onResume()
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.resumeStalledUpdateIfNeeded()
     startAutomationService()
   }
 
@@ -75,4 +97,19 @@ class MainActivity : ComponentActivity() {
       e.printStackTrace()
     }
   }
+
+    override fun onStart() {
+        super.onStart()
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onStart()
+    }
+
+    override fun onStop() {
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onStop()
+        super.onStop()
+    }
+
+    override fun onDestroy() {
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onDestroy()
+        super.onDestroy()
+    }
 }
